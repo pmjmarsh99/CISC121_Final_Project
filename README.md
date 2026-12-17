@@ -46,7 +46,7 @@ The app can also run in Google Colab, which prints a public link.
 ## Testing and My Process
 
 ## Testing
-Automated tests: `python -m pytest -v` (14 tests pass; `sorted()` is used only inside the tests).
+Automated tests: `python -m pytest -v` ( `sorted()` is used only inside the tests).
 
 | What I tried | Expected | Actual |
 |---|---|---|
