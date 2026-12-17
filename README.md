@@ -2,11 +2,18 @@
 
 ## Chosen Problem:  The Ross Memorial Hospital in Lindsay, Ontario often struggles with long wait queues and understaffing, 
 which means that patients experience a delay in care, and nursing staff become overwhelmed with paperwork and organization on 
-top of their medical priorities. To help this, I have created a merge sort simulator that nurses can use to keep hold of the patient waitlist,
-while adapting to illness ranking. This way, the list can be updated based on change of symptoms, and patients can be seen in priority order.
+top of their medical priorities. This app lets a user build a fictional waiting-room queue and uses Merge Sort to order it 
+by CTAS triage level (1 = most urgent, 5 = least urgent), showing every step so learners such as nursing students can see how the order is built. 
 I consulted my best friends from home, who are all nursing students in their last semester, who said that this is a real concern in the nursing
-world. To prevent the algorithm from being abused, the triage nurses will be in control of the inputs, rather than giving full control to
-the patient. The app can also simulate a busy ER, with pre-determined inputs so it can be used to train the nursing students as well!
+world. This is a simplified, fictional training tool, not for real clinical use.
+In real triage, nurse judgment decides priority within a level, and a real version would have only triage nurses entering patients.
+
+## Chosen Algorithm
+**Merge Sort**, written by hand in app.py (no `sorted()` or `.sort()`).
+
+**Why it works for my scenario:** Merge Sort is stable, so patients with the same CTAS level stay in arrival order and nobody jumps the line. It always takes about n log n steps, and its split and merge phases are easy to show visually.
+
+**Preconditions:** the queue list is always in arrival order, because patients are only added to the end. At least 2 patients are needed to sort (maximum 15 for app simplicity). CTAS must be a whole number from 1 to 5, and the complaint can't be blank. Otherwise the app shows an error message.
 
 ## DEMO (Shortened version, full version located on GitHub Repo)
 https://github.com/user-attachments/assets/2997b21e-d28f-49ec-a111-354ad22e4a5d
@@ -28,17 +35,26 @@ Flowchart:
 ## Steps To Run
 
 pip install -r requirements.txt
-rossmemorialtriageapp.py
+app.py
 
-Then open the colab link
+Open http://127.0.0.1:7860 in your browser. (On Windows, use `py` instead of `python` if needed.) 
+The app can also run in Google Colab, which prints a public link.
 
 ## Render Link
 
 
 ## Testing and My Process
 
-When I tried to run the queue with one patient, 
+## Testing
+Automated tests: `python -m pytest -v` (14 tests pass; `sorted()` is used only inside the tests).
 
+| What I tried | Expected | Actual |
+|---|---|---|
+| Queue with 1 patient, or empty | Error: add at least 2 patients | Pass |
+| Already sorted / reverse order | Correct order | Pass |
+| All the same CTAS level | Arrival order unchanged | Pass |
+| CTAS of 0, 6, 2.5 or blank | Error message, patient not added | Pass |
+| 16th patient | "Queue is full" message | Pass |
 
 ## Author and Acknowledgement
 
