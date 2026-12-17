@@ -29,6 +29,9 @@ Purple = item being worked on
 Green (ring) = patient assigned to be looked at next
 Purple (ring) = the patient just compared to. 
 
+Keeping the user-facing action items simple helps the trainees understand the 
+effectiveness of the app, rather than the semantics behind how it works
+
 Flowchart: 
 <img width="2182" height="3086" alt="AdobeExpressPhotos_e12808ad86dc45c599722f38b9b7e5e0_CopyEdited" src="https://github.com/user-attachments/assets/0f1a9011-9e19-43d0-8302-d361db3c6fbb" />
 
@@ -42,6 +45,9 @@ The app can also run in Google Colab, which prints a public link.
 
 ## Render Link
 
+https://cisc121-final-project-jn5p.onrender.com/
+
+Please let me know if you come across any issues! I am happy to share again :)
 
 ## Testing and My Process
 
@@ -56,6 +62,9 @@ Automated tests: `python -m pytest -v` ( `sorted()` is used only inside the test
 | CTAS of 0, 6, 2.5 or blank | Error message, patient not added | Pass |
 | 16th patient | "Queue is full" message | Pass |
 
+Queue with 0 or 1 patient example
+https://github.com/user-attachments/assets/ad7e9cd5-ca02-4cbb-bb1c-daf9ad5784c3
+
 ## Author and Acknowledgement
 
 Author: Payton Marsh for CISC 121, Introduction to Computing Science, Queen's University
@@ -68,7 +77,7 @@ Sources:
 
 
 This project was developed with the Level 4 Aid of Claude Anthropic Sonnet 5.5 LLM. 
-This tool was used to help brainstorm coding methods, clean and improve code, and guide 
+This tool was used to help brainstorm coding methods, clean, generate and enhance code, and assist 
 the user on best approaches to complete the assignment. All mistakes and omissions are my own.
 
 
