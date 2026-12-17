@@ -28,7 +28,7 @@ Flowchart:
 ## Steps To Run
 
 pip install -r requirements.txt
-python app.py
+rossmemorialtriageapp.py
 
 Then open the colab link
 
