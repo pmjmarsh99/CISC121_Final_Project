@@ -391,9 +391,8 @@ with gr.Blocks(title="Ross Memorial ED Triage Board - Merge Sort") as demo:
 
 
 if __name__ == "__main__":
-    try:
-        port = int(os.environ.get("PORT", 7860))
-        demo.launch(server_name="0.0.0.0", server_port=port, share="google.colab" in sys.modules)
-    except OSError:
-        # Fallback without forcing a specific port
-        demo.launch(server_name="0.0.0.0", share="google.colab" in sys.modules)
+    demo.launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860)),
+        share="google.colab" in sys.modules,   # only True when running in Colab
+    )
