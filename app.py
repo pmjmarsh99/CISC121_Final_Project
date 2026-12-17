@@ -347,7 +347,7 @@ def change_step(steps, index):
 with gr.Blocks(title="Ross Memorial ED Triage Board - Merge Sort") as demo:
     gr.Markdown(
         "# Ross Memorial ED Triage Board - Merge Sort Simulator\n"
-        "**Educational project (CISC 121). Fictional scenario. Not affiliated with Ross Memorial "
+        "**Created by Payton Marsh for CISC 121 (QueensU). Fictional scenario. Not affiliated with Ross Memorial "
         "Hospital and not for real medical use.**\n\n"
         "Patients get a CTAS level from 1 (most urgent) to 5 (least urgent). Merge Sort puts the most "
         "urgent patients first, and patients with the same level stay in the order they arrived.\n\n"
